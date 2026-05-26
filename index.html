@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Secret</title>
+  <style>
+    body{
+      background:#111;
+      color:white;
+      font-family:Arial;
+      text-align:center;
+      padding-top:80px;
+    }
+
+    input{
+      padding:12px;
+      font-size:20px;
+      border-radius:10px;
+      border:none;
+      width:200px;
+      text-align:center;
+    }
+
+    button{
+      padding:12px 20px;
+      font-size:18px;
+      border:none;
+      border-radius:10px;
+      background:#ff4d6d;
+      color:white;
+      cursor:pointer;
+      margin-left:10px;
+    }
+
+    img{
+      margin-top:30px;
+      max-width:300px;
+      border-radius:20px;
+      display:none;
+      box-shadow:0 0 20px rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Entre le code secret</h1>
+
+  <input type="password" id="code" placeholder="Code">
+  <button onclick="checkCode()">Valider</button>
+
+  <br>
+
+  <!-- Mets ici ta photo -->
+  <img id="secretImage" src="photo.jpg" alt="Photo secrète">
+
+  <script>
+    function checkCode() {
+      const code = document.getElementById("code").value;
+
+      if(code === "1505"){
+        document.getElementById("secretImage").style.display = "block";
+      } else {
+        alert("Mauvais code");
+      }
+    }
+  </script>
+
+</body>
+</html>
